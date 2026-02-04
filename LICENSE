@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2026 Hospital Management System Development Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Educational Use Notice
+
+This project is developed as part of a Data Structures and Algorithms course.
+It demonstrates practical applications of:
+- Binary Search Trees (BST)
+- Priority Queues (Min-Heap)
+- FIFO Queues
+- Database Integration
+- Enterprise Software Design Patterns
+
+## Disclaimer
+
+This is an educational project and should not be used in production
+healthcare environments without proper:
+- HIPAA compliance review
+- Security audit
+- Legal consultation
+- Professional medical software certification
+
+## Third-Party Components
+
+This software uses the following third-party libraries:
+
+### Microsoft JDBC Driver for SQL Server
+- License: MIT License
+- Source: https://github.com/microsoft/mssql-jdbc
+- Copyright: Microsoft Corporation
+
+### Java Standard Library
+- License: GPL v2 with Classpath Exception
+- Source: https://openjdk.java.net/
+- Copyright: Oracle Corporation and/or its affiliates
+
